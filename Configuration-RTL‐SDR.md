@@ -1,4 +1,9 @@
-For example, RTL-SDR with a sample rate of 2400000 and a center frequency of 145MHz can be used with this configuration:
+For example, RTL-SDR with a sample rate of 2400000 and a center frequency of 145MHz can be ran with this command:
+```
+rtl_sdr -f 145000000 -s 3200000 - | ./build/spectrumserver --config config.toml
+```
+
+The example config.toml is:
 
 ```
 [server]
