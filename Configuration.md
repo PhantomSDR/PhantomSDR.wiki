@@ -1,5 +1,6 @@
 Modify config.toml
 
+```
 [server]
 port=9002 # Server port
 html_root="html-svelte/dist/" # HTML files to be hosted
@@ -31,3 +32,4 @@ format="s16" # Sample format: u8, s8, u16, s16, u32, s32, f32, f64
 [input.defaults]
 frequency=7325000 # Default frequency to show user
 modulation="AM" # Default modulation
+```
