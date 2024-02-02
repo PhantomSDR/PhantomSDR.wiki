@@ -17,13 +17,13 @@ waterfall=1000
 events=1000
 
 [input]
-sps=100000000 # Input Sample Rate
-fft_size=8388608 # FFT bins
+sps=3200000 # Input Sample Rate
+fft_size=65536 # FFT bins
 fft_threads=4 # FFT threads
 frequency=0 # Baseband frequency
-signal="real" # real or iq
-accelerator="opencl" # Accelerator: none, cuda, opencl
-audio_sps=48000 # Audio Sample Rate
+signal="iq" # real or iq
+accelerator="none" # Accelerator: none, cuda, opencl
+audio_sps=24000 # Audio Sample Rate
 audio_compression="flac" # flac or opus
 waterfall_size=2048
 waterfall_compression="zstd" # zstd or av1
@@ -31,9 +31,9 @@ waterfall_compression="zstd" # zstd or av1
 
 [input.driver]
 name="stdin" # Driver name
-format="s16" # Sample format: u8, s8, u16, s16, u32, s32, f32, f64
+format="u8" # Sample format: u8, s8, u16, s16, u32, s32, f32, f64
 
 [input.defaults]
-frequency=7325000 # Default frequency to show user
-modulation="AM" # Default modulation
+frequency=145500000 # Default frequency to show user
+modulation="FM" # Default modulation
 ```
