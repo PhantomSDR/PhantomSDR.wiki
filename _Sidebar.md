@@ -2,7 +2,7 @@
     <li><a href="Installation">Installation</a></li>
     <li><a href="Configuration">Configuration</a>
         <ul>
-        <li><a href="Configuration-RTL-SDR">RTL-SDR</a></li>
+        <li><a href="Configuration-RTL‐SDR">RTL-SDR</a></li>
         <li><a href="Configuration-RX888">RX888</a></li>
         </ul>
     </li>
