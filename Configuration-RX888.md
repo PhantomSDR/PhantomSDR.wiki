@@ -1,6 +1,8 @@
 Command:
 
 Obtain rx888_stream from https://github.com/rhgndf/rx888_stream
+
+
 `rx888_stream -f ../rx888_stream/SDDC_FX3.img -s 100000000 -g 50 -m high -d --pga -o - | build/spectrumserver --config config.toml`
 
 Config (change the accelerator to the right type):
