@@ -1,3 +1,5 @@
+This command only works for MK2 variants for now.
+
 Command:
 
 Obtain rx888_stream from https://github.com/rhgndf/rx888_stream
