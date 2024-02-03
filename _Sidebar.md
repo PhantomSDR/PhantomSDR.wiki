@@ -3,7 +3,7 @@
     <li><a href="Configuration">Configuration</a>
         <ul>
         <li><a href="Configuration-RTL‐SDR">RTL-SDR</a></li>
-        <li><a href="Configuration-RX888">RX888</a></li>
+        <li><a href="Configuration-RX888">RX888 MK2</a></li>
         </ul>
     </li>
 </ul>
