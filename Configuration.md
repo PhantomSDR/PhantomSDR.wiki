@@ -35,10 +35,10 @@ password="" # Secret ID/password to register, ensures only you can update the de
 Whether to register the server with phantomsdr.github.io/servers
 ### name
 Name of your server
-### hardware
-SDR hardware used (optional)
 ### antenna
 Antenna used (optional)
+### hardware
+SDR hardware used (optional)
 ### description
 Additional description you would like to put (optional)
 ### url
