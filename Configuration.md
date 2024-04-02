@@ -65,6 +65,7 @@ Maximum number of users who can see what other users are hearing
 [input]
 sps=20000000 # Input Sample Rate
 fft_size=1048576 # FFT bins
+brightness_offset=0 # Waterfall brightness offset. Reduce to negative if you see black regions in the waterfall
 frequency=98000000 # Baseband frequency
 signal="iq" # real or iq
 accelerator="none" # Accelerator: none, cuda, opencl
@@ -77,6 +78,8 @@ waterfall_compression="zstd" # zstd
 Samples per second, sample rate.
 ### fft_size
 Size of the FFT used. This affects how far you can zoom into the waterfall. Recommended to be a power of 2 to be perfomant
+### brightness_offset
+Reduce to negative if you see black regions in the waterfall. Try values from -1 to -10.
 ### frequency
 Base frequency of the input sample stream. For real signals, it is the lowest signal. For IQ signal it is the center.
 ### signal
