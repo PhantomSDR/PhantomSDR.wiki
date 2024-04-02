@@ -11,3 +11,5 @@ The SDR should have a software command that outputs samples to standard out. Run
 ```
 sdr_rx_command | ./path/to/spectrumserver --config config.toml
 ```
+
+Recommended: setup HTTPS, using nginx or apache and forward to the spectrum server.
