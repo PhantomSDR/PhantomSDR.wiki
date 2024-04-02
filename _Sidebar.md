@@ -1,4 +1,5 @@
 <ul>
+    <li><a href="Setup">Setup Instructions</a></li>
     <li><a href="Installation">Installation</a></li>
     <li><a href="Configuration">Configuration</a>
         <ul>
