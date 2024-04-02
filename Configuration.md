@@ -39,7 +39,7 @@ Antenna used
 ### description
 Additional description you would like to put
 ### url
-Optional. Overrides the default url the server list gives.
+Optional. Overrides the default url the server list gives. Remember to put https:// or http:// 
 
 If empty, the server list will show as http://originating_ip:port/
 
