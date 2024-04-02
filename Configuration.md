@@ -26,6 +26,7 @@ Number of threads used for the webpage and demodulation
 enable=true # Set to true to publish the server
 name="Name"
 antenna="Antenna"
+hardware="SomeSDR"
 description="Description"
 url="" # Custom URL, if not server assigns http://ip:port
 password="" # Secret ID/password to register, ensures only you can update the details, if left blank a random ID is generated
