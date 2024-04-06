@@ -2,6 +2,7 @@
 
 ## Compile and install the software
 Installation link on the sidebar
+
 For windows users, there is a precompiled binary in the releases tab.
 
 ## Edit config.toml
